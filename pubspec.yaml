@@ -1,0 +1,19 @@
+
+name: mycircle_full
+description: Full MyCircle-like app
+version: 1.0.0
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  firebase_core: ^3.0.0
+  cloud_firestore: ^5.0.0
+  firebase_auth: ^5.0.0
+  firebase_storage: ^12.0.0
+  image_picker: ^1.0.0
+  geolocator: ^10.0.0
+
+flutter:
+  uses-material-design: true
